@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water Level Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>💧 Water Level Monitoring</h1>
+
+    <div class="card">
+      <h2>Ketinggian Air</h2>
+      <div id="distanceValue">0 cm</div>
+    </div>
+
+    <div class="lights">
+      <div id="greenLight" class="light green"></div>
+      <div id="yellowLight" class="light yellow"></div>
+      <div id="redLight" class="light red"></div>
+    </div>
+
+    <div id="statusText" class="status">MENUNGGU DATA...</div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
